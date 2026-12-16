@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid, LabelList, Cell } from "recharts";
 import { content, chartData } from "./content.js";
+import myriskexpLogo from "./assets/myriskexp-logo.png";
 
 const BLUE = "#2563eb";
 const NAVY = "#1e3a5f";
@@ -137,13 +138,9 @@ export default function App() {
       <header className="bg-gradient-to-r from-slate-900 via-slate-800 to-blue-900 text-white px-4 sm:px-6 py-8">
         <div className="max-w-5xl mx-auto">
           <div className="flex items-start justify-between gap-4 mb-4">
-            {/* Espacio reservado: David colocará aquí su logo (pendiente) */}
-            <div
-              className="h-12 min-w-[7rem] px-3 flex items-center justify-center rounded border border-dashed border-slate-400 text-[11px] text-slate-300"
-              aria-label={t.logoPlaceholder}
-            >
-              {t.logoPlaceholder}
-            </div>
+            <a href="https://github.com/myriskexp" target="_blank" rel="noreferrer" title="MyRiskExp">
+              <img src={myriskexpLogo} alt="MyRiskExp" className="h-12 w-12 md:h-14 md:w-14 drop-shadow" />
+            </a>
             <div className="flex rounded overflow-hidden border border-blue-300 text-xs font-semibold" role="group" aria-label={t.langLabel}>
               {["es", "en"].map((l) => (
                 <button
