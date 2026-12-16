@@ -133,7 +133,7 @@ export const content = {
       ],
       sourcesLabel: "Fuentes:",
       sources: "APPA · Packaged Facts · Chewy · Petco · Sectorial · Agronegocios · Mall & Retail · ICA · FDA",
-      code: "Código y app: repositorio Pet_Shop_market (enlace pendiente: aún por crear).",
+      code: "Código y app: repositorio",
     },
     footer: {
       by: "Desarrollado por MyRiskExp — Risk Analysis & Strategic Intelligence",
@@ -272,7 +272,7 @@ export const content = {
       ],
       sourcesLabel: "Sources:",
       sources: "APPA · Packaged Facts · Chewy · Petco · Sectorial · Agronegocios · Mall & Retail · ICA · FDA",
-      code: "Code and app: Pet_Shop_market repository (link pending: not yet created).",
+      code: "Code and app: repository",
     },
     footer: {
       by: "Developed by MyRiskExp — Risk Analysis & Strategic Intelligence",

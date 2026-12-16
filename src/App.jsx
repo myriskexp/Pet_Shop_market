@@ -305,7 +305,12 @@ export default function App() {
           <Callout type="info">
             <strong>{t.how.sourcesLabel}</strong> {t.how.sources}
           </Callout>
-          <p className="text-sm text-slate-600">{t.how.code}</p>
+          <p className="text-sm text-slate-600">
+            {t.how.code}{" "}
+            <a className="underline text-blue-700" href="https://github.com/myriskexp/Pet_Shop_market" target="_blank" rel="noreferrer">
+              github.com/myriskexp/Pet_Shop_market
+            </a>
+          </p>
         </Section>
       </main>
 
